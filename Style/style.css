@@ -1,0 +1,79 @@
+/* ------ Global ------ */
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(#0f172a, #1e293b);
+    color: #E5E7EB;
+}
+
+.container {
+    width: 85%;
+    margin: 90px auto;
+    text-align: center;
+}
+
+h1, h2 {
+    color: #FACC15;
+}
+
+p {
+    color: #E5E7EB;
+    line-height: 1.8;
+}
+
+/* ------ Cards ------ */
+.card, .track-card, .tool-card {
+    background: #111827;
+    padding: 25px;
+    margin: 20px 0;
+    border-radius: 12px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.4);
+    transition: 0.3s ease;
+}
+
+.card:hover {
+    transform: scale(1.02);
+    box-shadow: 0 0 25px #0078D7;
+}
+
+/* ------ Navbar ------ */
+.navbar {
+    background: rgba(15, 23, 42, 0.95);
+    backdrop-filter: blur(10px);
+}
+
+.navbar-brand {
+    color: #FACC15 !important;
+    font-weight: bold;
+}
+
+.nav-link {
+    color: #E5E7EB !important;
+    font-weight: 500;
+}
+
+.nav-link:hover {
+    color: #FACC15 !important;
+}
+
+/* ------ Buttons ------ */
+.btn-main, .btn {
+    background: #FACC15;
+    color: black;
+    font-weight: bold;
+    border-radius: 8px;
+    padding: 10px 25px;
+    border: none;
+}
+
+a.btn {
+    text-decoration: none;
+}
+
+/* ------ Footer ------ */
+footer {
+    background: #020617;
+    padding: 20px;
+    text-align: center;
+    color: #E5E7EB;
+}

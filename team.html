@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Our Team - LearnPath</title>
+
+    <!-- Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(#0f172a, #1e293b);
+            color: #E5E7EB;
+        }
+
+        .container {
+            width: 85%;
+            margin: 70px auto;
+            text-align: center;
+        }
+
+        h1 {
+            font-size: 40px;
+            color: #FACC15;
+            margin-bottom: 20px;
+        }
+
+        .team-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+            margin-top: 40px;
+        }
+
+        .card {
+            background: #111827;
+            padding: 22px;
+            border-radius: 12px;
+            box-shadow: 0 0 15px rgba(0,0,0,0.4);
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: scale(1.02);
+            box-shadow: 0 0 25px #0078D7;
+        }
+
+        .avatar {
+            width: 60px;
+            height: 60px;
+            margin: 0 auto 10px;
+            border-radius: 12px;
+            background: #FACC15;
+            color: #1E293B;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 22px;
+            font-weight: bold;
+        }
+
+        h3 {
+            margin-bottom: 10px;
+            color: #FACC15;
+        }
+
+        p {
+            font-size: 15px;
+            line-height: 1.6;
+            color: #E5E7EB;
+        }
+
+        /* Responsive */
+        @media (max-width: 900px) {
+            .team-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 600px) {
+            .team-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg fixed-top">
+  <div class="container">
+    <a class="navbar-brand" href="#">Tech Learning</a>
+    <button class="navbar-toggler bg-light" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navMenu">
+      <ul class="navbar-nav ms-auto mb-2 mb-lg-0 gap-3">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="">Tracks</a></li>
+        <li class="nav-item"><a class="nav-link" href="team.html">Team</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+    <div class="container">
+
+        <h1>Meet the Team</h1>
+        <p>LearnPath is built by a dedicated group of students, each contributing their skills to create a clear learning roadmap for others.</p>
+
+        <div class="team-grid">
+
+            <!-- Loay -->
+            <div class="card">
+                <div class="avatar">L</div>
+                <h3>Loay (Leader)</h3>
+                <p>
+                    Pages: <strong>about.html, team.html, feedback.html</strong><br>
+                    Focus: Layout, animations, forms, validation, and JS interactions.
+                </p>
+            </div>
+
+            <!-- Mohamed Mahmoud -->
+            <div class="card">
+                <div class="avatar">MM</div>
+                <h3>Mohamed Mahmoud</h3>
+                <p>
+                    Pages: <strong>index.html, tracks.html</strong><br>
+                    Focus: Main template, CSS/JS structure, navbar & footer, final merge.
+                </p>
+            </div>
+
+            <!-- Mohamed Hany -->
+            <div class="card">
+                <div class="avatar">MH</div>
+                <h3>Mohamed Hany</h3>
+                <p>
+                    Pages: <strong>web.html, web_details.html</strong><br>
+                    Focus: Web development roadmap and styling.
+                </p>
+            </div>
+
+            <!-- Mohamed Riad -->
+            <div class="card">
+                <div class="avatar">MR</div>
+                <h3>Mohamed Riad</h3>
+                <p>
+                    Pages: <strong>cyber.html, cyber_tools.html</strong><br>
+                    Focus: Cybersecurity track and tools section.
+                </p>
+            </div>
+
+            <!-- Salama -->
+            <div class="card">
+                <div class="avatar">S</div>
+                <h3>Salama</h3>
+                <p>
+                    Pages: <strong>ai.html, ai_resources.html</strong><br>
+                    Focus: AI track, resources, and visual elements.
+                </p>
+            </div>
+
+            <!-- Noor -->
+            <div class="card">
+                <div class="avatar">N</div>
+                <h3>Noor</h3>
+                <p>
+                    Pages: <strong>network.html, network_basics.html, contact.html</strong><br>
+                    Focus: Networking track, layout, and responsive design.
+                </p>
+            </div>
+
+        </div>
+    </div>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
